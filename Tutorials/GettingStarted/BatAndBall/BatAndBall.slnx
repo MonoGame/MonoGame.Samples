@@ -1,0 +1,16 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Platforms/">
+    <Project Path="Platforms/DesktopGL/BatAndBall.DesktopGL.csproj" />
+    <Project Path="Platforms/DesktopVK/BatAndBall.DesktopVK.csproj" />
+    <Project Path="Platforms/WindowsDX12/BatAndBall.WindowsDX12.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/DesktopGL4/">
+    <Project Path="Platforms/DesktopGL4/BatAndBall.DesktopGL4.csproj" />
+  </Folder>
+  <Project Path="Content/Content.csproj" />
+</Solution>
